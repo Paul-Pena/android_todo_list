@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".DetailActivity">
+
+    <TextView
+        android:id="@+id/taskTitle_tv"
+        android:layout_width="243dp"
+        android:layout_height="126dp"
+        android:layout_marginTop="64dp"
+        android:text="TextView"
+        android:textAlignment="center"
+        android:textSize="20sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.497"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/taskPri_tv"
+        android:layout_width="170dp"
+        android:layout_height="67dp"
+        android:layout_marginTop="28dp"
+        android:text="TextView"
+        android:textAlignment="center"
+        android:textSize="20sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.497"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/taskTitle_tv" />
+
+    <TextView
+        android:id="@+id/taskStatus_tv"
+        android:layout_width="173dp"
+        android:layout_height="75dp"
+        android:layout_marginTop="40dp"
+        android:text="TextView"
+        android:textAlignment="center"
+        android:textSize="20sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.201"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/taskPri_tv" />
+
+    <TextView
+        android:id="@+id/taskId_tv"
+        android:layout_width="168dp"
+        android:layout_height="61dp"
+        android:layout_marginTop="132dp"
+        android:text="TextView"
+        android:textAlignment="center"
+        android:textSize="20sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.497"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/taskStatus_tv" />
+
+    <TextView
+        android:id="@+id/taskDate_tv"
+        android:layout_width="178dp"
+        android:layout_height="71dp"
+        android:layout_marginTop="32dp"
+        android:text="TextView"
+        android:textAlignment="center"
+        android:textSize="20sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.51"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/taskStatus_tv" />
+
+    <Button
+        android:id="@+id/addcalbtn"
+        android:layout_width="281dp"
+        android:layout_height="50dp"
+        android:layout_marginTop="36dp"
+        android:text="Add To Calendar"
+        android:textAlignment="center"
+        android:textSize="20sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/taskId_tv" />
+
+    <ImageView
+        android:id="@+id/task_complete"
+        android:layout_width="105dp"
+        android:layout_height="87dp"
+        android:layout_marginTop="36dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.529"
+        app:layout_constraintStart_toEndOf="@+id/taskStatus_tv"
+        app:layout_constraintTop_toBottomOf="@+id/taskPri_tv"
+        app:srcCompat="@drawable/task_completed" />
+
+    <ImageView
+        android:id="@+id/task_in_progress"
+        android:layout_width="104dp"
+        android:layout_height="91dp"
+        android:layout_marginTop="32dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.523"
+        app:layout_constraintStart_toEndOf="@+id/taskStatus_tv"
+        app:layout_constraintTop_toBottomOf="@+id/taskPri_tv"
+        app:srcCompat="@drawable/task_in_progress" />
+
+    <ImageView
+        android:id="@+id/task_incomplete"
+        android:layout_width="102dp"
+        android:layout_height="84dp"
+        android:layout_marginTop="36dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.545"
+        app:layout_constraintStart_toEndOf="@+id/taskStatus_tv"
+        app:layout_constraintTop_toBottomOf="@+id/taskPri_tv"
+        app:srcCompat="@drawable/task_incomplete" />
+</androidx.constraintlayout.widget.ConstraintLayout>
